@@ -2,7 +2,7 @@
 
 | ایپ | تازہ ورژن | ڈاؤنلوڈ |
 |---|---|---|
-| جامعہ صدیقیہ (تنخواہ اور حاضری) | 4.4 | [JamiaSiddiqia-4.4.apk](https://github.com/SabirMasood/jamia-apps/raw/main/salary/JamiaSiddiqia-4.4.apk) |
+| جامعہ صدیقیہ (تنخواہ اور حاضری) | 4.5 | [JamiaSiddiqia-4.5.apk](https://github.com/SabirMasood/jamia-apps/raw/main/salary/JamiaSiddiqia-4.5.apk) |
 
 ہر ایپ کا اپنا فولڈر ہے۔ `latest.json` سے ایپ خود دیکھتی ہے کہ نیا ورژن آیا ہے یا نہیں۔
 اس ریپو میں صرف ایپ کی فائلیں ہیں، کوئی ڈیٹا نہیں۔ ہر ایپ لاگ اِن کے بغیر کچھ نہیں دکھاتی۔
