@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "4.6",
-  "apk": "https://raw.githubusercontent.com/SabirMasood/jamia-apps/main/salary/JamiaSiddiqia-4.6.apk",
-  "size": 4664842,
-  "notes": "طلبہ کی تصویریں (ایڈمن کیمرے یا گیلری سے لگائے)، تصویر کے گرد نیلا دائرہ، اور رول نمبر تصویر کے نیچے"
+  "versionCode": 26,
+  "versionName": "4.6.1",
+  "apk": "https://raw.githubusercontent.com/SabirMasood/jamia-apps/main/salary/JamiaSiddiqia-4.6.1.apk",
+  "size": 4681425,
+  "notes": "تصویر لگاتے وقت ایپ بند ہونے کی خرابی ٹھیک ہو گئی، اور اب کبھی ایپ اچانک بند ہو تو اگلی بار اس کی وجہ بھیجنے کا بٹن آئے گا"
 }
